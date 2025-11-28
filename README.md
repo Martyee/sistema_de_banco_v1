@@ -1,32 +1,59 @@
-# 🏦 Sistema Bancário Simples
+# 💰 Sistema Bancário em Python
 
-Um sistema bancário em Python com funcionalidades básicas e interface otimizada.
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
+![POO](https://img.shields.io/badge/Programação-Orientada%20a%20Objetos-green)
+![Status](https://img.shields.io/badge/Status-Concluído-success)
 
-Criado apenas para testar e validar as minhas habilidades com as funções básicas e de formatação do Python.
+Um sistema bancário simples desenvolvido em Python para demonstrar conceitos de Programação Orientada a Objetos (POO). Este projeto foi criado para testar e aprimorar habilidades em Python e aplicar os pilares fundamentais da POO.
 
-## ✨ **Funcionalidades Principais**
+## 🎯 Objetivo do Projeto
 
-- **💰 Depósito**: Adicionar dinheiro à conta
-- **💸 Saque**: Retirar dinheiro (com limites de segurança)
-- **💳 Consulta de Saldo**: Ver saldo atual
-- **📋 Extrato**: Histórico completo de transações
-- **🚪 Sair**: Finalizar o sistema
+Este projeto tem como objetivo principal:
+- Praticar e demonstrar conhecimentos em Python
+- Implementar os conceitos de POO de forma prática
+- Desenvolver um sistema funcional com interface de linha de comando
+- Servir como portfólio para habilidades de programação
 
-### **2. Funcionalidades Disponíveis**
-- **D** - Realizar depósito
-- **S** - Realizar saque
-- **E** - Visualizar extrato
-- **V** - Verificar saldo
-- **F** - Finalizar sistema
+## 📋 Funcionalidades
 
-## 🎯 **Características do Sistema**
+### 👥 Gestão de Usuários
+- ✅ Cadastro de novos usuários (Pessoa Física)
+- ✅ Validação de CPF único
+- ✅ Armazenamento de dados pessoais
 
-### **Limites de Segurança**
-- **Limite por saque**: R$ 500,00
-- **Limite diário**: 3 saques por dia
-- **Validação**: Verificação de saldo antes de operações
+### 🏦 Gestão de Contas
+- ✅ Criação de contas correntes
+- ✅ Associação de contas a usuários
+- ✅ Listagem de todas as contas
+- ✅ Número de conta sequencial automático
 
-### **Formatação e Interface**
-- **Moeda brasileira**: Formatação R$ 1.234,56
-- **Timestamps**: Data e hora em cada transação
-- **Menu visual**: Interface com bordas e emojis
+### 💰 Operações Bancárias
+- ✅ **Depósito**: Adicionar fundos à conta
+- ✅ **Saque**: Retirar fundos com limites pré-definidos
+- ✅ **Extrato**: Visualizar histórico de transações
+- ✅ **Saldo**: Consultar saldo atual
+
+### ⚙️ Regras de Negócio
+- Limite de R$ 500,00 por saque
+- Limite de 3 saques diários por conta
+- Validação de saldo suficiente
+- Registro detalhado de transações com timestamp
+
+## 🛠️ Tecnologias e Conceitos Utilizados
+
+- **Linguagem**: Python 3.8+
+- **Paradigma**: Programação Orientada a Objetos (POO)
+- **Módulos**: `os`, `datetime`, `abc`
+- **Padrões**: Properties, Class Methods, Abstract Classes
+
+## 👨‍💻 Desenvolvido para Aprendizado
+
+Este projeto foi desenvolvido com foco educacional para:
+- Consolidar conhecimentos em Python
+- Aplicar conceitos teóricos de POO na prática
+- Demonstrar habilidades de organização de código
+- Servir como base para projetos mais complexos
+
+---
+
+**Desenvolvido com 💙 e ☕ para demonstrar habilidades em Python e POO**
